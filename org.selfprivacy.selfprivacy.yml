@@ -60,7 +60,7 @@ modules:
     sources:
       - type: git
         url: https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app.git
-        commit: d069e149d888332bcce9165cc8a9d89df8d783bc
+        commit: 6bfd3a1c78fca2c0e511b140da7740371268067f
       - generated/sources/pubspec.json
     modules:
       - generated/modules/flutter-sdk-3.35.7.json
